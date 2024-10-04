@@ -1,6 +1,7 @@
 # Heading 1
 
 Welcome to the Writing-Exercise wiki!
+
 Tables in the wiki:
 
 | col1 | col2 | col3 |

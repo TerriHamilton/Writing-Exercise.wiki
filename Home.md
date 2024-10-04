@@ -14,7 +14,9 @@ Tables in the wiki:
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ### Heading 3
-Tgiving-Aldens.jpg
+
+![image](https://github.com/TerriHamilton/Writing-Exercise/blob/master/Tgiving-Aldens.jpg)
+
 Email me...
 [hamilton.terri@gmail.com](mailto:hamilton.terri@gmail.com)
 

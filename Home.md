@@ -21,7 +21,7 @@ Tables in the wiki:
 
 ### Heading 3
 
-![image](https://github.com/TerriHamilton/Writing-Exercise/blob/Tgiving-Aldens.jpg)
+![Ancestor image ](https://github.com/TerriHamilton/Writing-Exercise/blob/Tgiving-Aldens.jpg)
 
 Email me...
 [hamilton.terri@gmail.com](mailto:hamilton.terri@gmail.com)

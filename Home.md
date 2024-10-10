@@ -26,4 +26,8 @@ Tables in the wiki:
 Email me...
 [hamilton.terri@gmail.com](mailto:hamilton.terri@gmail.com)
 
-
+<div align="left">
+      <a href="https://youtu.be/N9qYF9DZPdw?si=90AZZPuzhoPUnwMq">
+            <img src="https://i.ytimg.com/vi/N9qYF9DZPdw/hq720.jpg" style="width:100%;">
+      </a>
+</div>

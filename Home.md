@@ -28,6 +28,6 @@ Email me...
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=N9qYF9DZPdw">
-            <<img src="https://img.youtube.com/vi/N9qYF9DZPdw.jpg" style="width:100%;">
+            <<img src="https://img.youtube.com/vi/N9qYF9DZPdw/0.jpg" style="width:100%;">
       </a>
 </div>
